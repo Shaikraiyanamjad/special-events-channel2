@@ -14,7 +14,7 @@ export function Partners() {
       <div className="relative">
         <div className="absolute inset-y-0 left-0 w-32 bg-gradient-to-r from-secondary to-transparent z-10" />
         <div className="absolute inset-y-0 right-0 w-32 bg-gradient-to-l from-secondary to-transparent z-10" />
-        <div className="flex marquee gap-6 w-max">
+        <div className="flex marquee gap-6 w-max min-w-max">
           {row.map((p, i) => (
             <div
               key={i}
